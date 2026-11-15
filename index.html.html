@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmad Qurthuby | Portfolio</title>
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #080b18;
+
+    color: white;
+
+    overflow-x: hidden;
+
+}
+
+
+
+body.light {
+
+    background: #edf1ff;
+
+    color: #17203b;
+
+}
+
+
+
+nav {
+
+    position: fixed;
+
+    top: 0;
+
+    width: 100%;
+
+    padding: 20px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: rgba(8,11,24,.8);
+
+    backdrop-filter: blur(15px);
+
+    z-index: 10;
+
+    border-bottom: 1px solid #ffffff15;
+
+}
+
+
+
+.logo {
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    color: #8b83ff;
+
+}
+
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 20px;
+
+    font-size: 14px;
+
+}
+
+
+
+nav a:hover {
+
+    color: #8b83ff;
+
+}
+
+
+
+button {
+
+    cursor: pointer;
+
+    border: none;
+
+}
+
+
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 120px 20px 70px;
+
+    background:
+
+      radial-gradient(circle at 50% 40%, #4937a744, transparent 45%);
+
+}
+
+
+
+.profile {
+
+    width: 135px;
+
+    height: 135px;
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 43px;
+
+    font-weight: bold;
+
+    background: linear-gradient(135deg,#7667ff,#00d4ff);
+
+    box-shadow: 0 0 35px #7667ff88;
+
+    animation: float 3s ease-in-out infinite;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+@keyframes float {
+
+    50% { transform: translateY(-15px); }
+
+}
+
+
+
+.tag {
+
+    color: #a9a2ff;
+
+    letter-spacing: 4px;
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+h1 {
+
+    font-size: clamp(35px,7vw,68px);
+
+    margin-bottom: 15px;
+
+}
+
+
+
+h1 span {
+
+    background: linear-gradient(90deg,#8b83ff,#00d4ff);
+
+    background-clip: text;
+
+    color: transparent;
+
+}
+
+
+
+.subtitle {
+
+    color: #a8aecb;
+
+    line-height: 1.8;
+
+    max-width: 550px;
+
+}
+
+
+
+.actions {
+
+    margin-top: 30px;
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+
+
+.btn {
+
+    padding: 14px 25px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(90deg,#7063ff,#00bfe9);
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+}
+
+
+
+.btn:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 25px #7063ff88;
+
+}
+
+
+
+.btn-outline {
+
+    background: transparent;
+
+    border: 1px solid #8178ff;
+
+    color: white;
+
+}
+
+
+
+section {
+
+    padding: 90px 8%;
+
+}
+
+
+
+.section-title {
+
+    text-align: center;
+
+    font-size: 32px;
+
+    margin-bottom: 40px;
+
+}
+
+
+
+.section-title span {
+
+    color: #8b83ff;
+
+}
+
+
+
+.about {
+
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: auto;
+
+    color: #a8aecb;
+
+    line-height: 2;
+
+}
+
+
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+
+    gap: 22px;
+
+}
+
+
+
+.card {
+
+    padding: 30px;
+
+    border: 1px solid #8178ff44;
+
+    border-radius: 18px;
+
+    background: linear-gradient(145deg,#171b36,#101326);
+
+    transition: .3s;
+
+}
+
+
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #8b83ff;
+
+    box-shadow: 0 10px 35px #5145ff22;
+
+}
+
+
+
+.card .emoji {
+
+    font-size: 35px;
+
+    margin-bottom: 18px;
+
+}
+
+
+
+.card h3 {
+
+    margin-bottom: 12px;
+
+    color: #a9a2ff;
+
+}
+
+
+
+.card p {
+
+    color: #a8aecb;
+
+    line-height: 1.7;
+
+    font-size: 14px;
+
+}
+
+
+
+/* BAGIAN SERTIFIKAT */
+
+.certificate-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+
+    gap: 22px;
+
+}
+
+
+
+.certificate-card {
+
+    background: linear-gradient(145deg,#171b36,#101326);
+
+    border: 1px solid #8178ff44;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: .3s;
+
+    cursor: pointer;
+
+}
+
+
+
+.certificate-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #8b83ff;
+
+    box-shadow: 0 10px 35px #5145ff33;
+
+}
+
+
+
+.certificate-card img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: contain;
+
+    background: #11152a;
+
+    padding: 10px;
+
+    display: block;
+
+    transition: .3s;
+
+}
+
+
+
+.certificate-card:hover img {
+
+    transform: scale(1.04);
+
+}
+
+
+
+.certificate-info {
+
+    padding: 17px;
+
+    text-align: center;
+
+}
+
+
+
+.certificate-info h3 {
+
+    color: #a9a2ff;
+
+    font-size: 16px;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+.certificate-info p {
+
+    color: #a8aecb;
+
+    font-size: 13px;
+
+}
+
+
+
+/* LIGHTBOX */
+
+.lightbox {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 100;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.92);
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px;
+
+}
+
+
+
+.lightbox.active {
+
+    display: flex;
+
+}
+
+
+
+.lightbox img {
+
+    max-width: 95%;
+
+    max-height: 85vh;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 35px #7667ff66;
+
+}
+
+
+
+.lightbox-close {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 30px;
+
+    color: white;
+
+    font-size: 38px;
+
+    background: transparent;
+
+}
+
+
+
+/* CONTACT */
+
+.contact {
+
+    text-align: center;
+
+    background: radial-gradient(circle,#342b6844,transparent 65%);
+
+}
+
+
+
+.contact .subtitle {
+
+    max-width: 100%;
+
+    width: 100%;
+
+    text-align: center;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    display: block;
+
+}
+
+
+
+footer {
+
+    padding: 25px;
+
+    text-align: center;
+
+    color: #9299b8;
+
+    border-top: 1px solid #ffffff15;
+
+}
+
+
+
+#message {
+
+    margin-top: 25px;
+
+    color: #00d4ff;
+
+    font-weight: bold;
+
+}
+
+
+
+body.light nav {
+
+    background: rgba(237,241,255,.9);
+
+}
+
+
+
+body.light nav a,
+
+body.light .btn-outline {
+
+    color: #17203b;
+
+}
+
+
+
+body.light .card,
+
+body.light .certificate-card {
+
+    background: white;
+
+}
+
+
+
+body.light .card p,
+
+body.light .about,
+
+body.light .subtitle,
+
+body.light .certificate-info p {
+
+    color: #4b5675;
+
+}
+
+
+
+body.light .card h3,
+
+body.light .certificate-info h3 {
+
+    color: #5145bb;
+
+}
+
+
+
+body.light .certificate-card img {
+
+    background: #edf1ff;
+
+}
+
+
+
+@media(max-width:600px) {
+
+    nav { padding: 16px 5%; }
+
+    nav a { margin-left: 8px; font-size: 11px; }
+
+    .logo { font-size: 16px; }
+
+    section { padding: 75px 6%; }
+
+
+
+    .certificate-grid {
+
+        grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+
+        gap: 12px;
+
+    }
+
+
+
+    .certificate-card img {
+
+        height: 140px;
+
+    }
+
+
+
+    .certificate-info {
+
+        padding: 12px;
+
+    }
+
+
+
+    .certificate-info h3 {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+</style>
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+    <div class="logo">AQ.</div>
+
+    <div>
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#certificates">Sertifikat</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+
+
+<div class="hero" id="home">
+
+    <div class="profile">AQ</div>
+
+    <div class="tag">WELCOME TO MY WEBSITE</div>
+
+
+
+    <h1>I'm <span>Ahmad Qurthuby</span></h1>
+
+
+
+    <p class="subtitle">
+
+        Student of TJKT | Technology Enthusiast<br>
+
+        Exploring technology, networking, and web development.
+
+    </p>
+
+
+
+    <div class="actions">
+
+        <button class="btn" onclick="kenalan()">
+
+            Kenali Saya
+
+        </button>
+
+
+
+        <a href="#skills">
+
+            <button class="btn btn-outline">
+
+                Lihat Keahlian
+
+            </button>
+
+        </a>
+
+    </div>
+
+
+
+    <div id="message"></div>
+
+</div>
+
+
+
+<section id="about">
+
+    <h2 class="section-title">About <span>Me</span></h2>
+
+
+
+    <p class="about">
+
+        Halo! Saya Ahmad Qurthuby, seorang pelajar jurusan
+
+        Teknik Jaringan Komputer dan Telekomunikasi (TJKT).
+
+        Saya tertarik dengan dunia teknologi, jaringan komputer,
+
+        server, dan pengembangan website.
+
+        Website ini merupakan salah satu proyek belajar saya.
+
+    </p>
+
+</section>
+
+
+
+<section id="skills">
+
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="emoji">🌐</div>
+
+            <h3>Networking</h3>
+
+            <p>Mempelajari IP Address, DHCP, DNS, routing, dan konfigurasi jaringan.</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <div class="emoji">🖥️</div>
+
+            <h3>Linux Server</h3>
+
+            <p>Mempelajari Debian Server, Apache, SSH, FTP, dan Samba.</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <div class="emoji">💻</div>
+
+            <h3>Web Development</h3>
+
+            <p>Mengenal HTML, CSS, JavaScript, dan pembuatan website.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="certificates">
+
+    <h2 class="section-title">My <span>Certificates</span></h2>
+
+
+
+    <p class="about" style="margin-bottom:35px;">
+
+        Beberapa sertifikat dan pencapaian yang pernah saya dapatkan.
+
+        Klik gambar untuk melihat ukuran lebih besar.
+
+    </p>
+
+
+
+    <div class="certificate-grid">
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/eND003Rt.png" alt="Sertifikat 1" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>IMAM LENS</h3>
+
+                <p>Sertifikat Penghargaan</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/6sQ64L14.png" alt="Gemini Certified Student K12" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Gemini Certified Student</h3>
+
+                <p>Certificate of Achievement</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/FShTX3Px.png" alt="Sertifikat Cybersecurity" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Cybersecurity Foundations</h3>
+
+                <p>Certificate of Completion</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/de0EzkBW.png" alt="Cisco Introduction to Cybersecurity" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Cisco Cybersecurity</h3>
+
+                <p>Introduction to Cybersecurity</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/CLKlJpnO.png" alt="Piagam Peringkat Nasional" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Peringkat Nasional</h3>
+
+                <p>Piagam Penghargaan</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/YkiyI1b6.png" alt="Medali Perak" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Medali Perak</h3>
+
+                <p>Indonesia Golden Generation Olympiad</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/g7amq0SW.png" alt="Medali Emas" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Medali Emas</h3>
+
+                <p>Olimpiade Pelajar Berprestasi Nusantara</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/aN4cEIth.jpeg" alt="Pocari Sweat Run 3K" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Pocari Sweat Run 3K</h3>
+
+                <p>Certificate of Participation</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="certificate-card" onclick="bukaSertifikat(this)">
+
+            <img src="https://cdn.corenexis.com/f/B35u58tx.jpeg" alt="Computer Training Activities" loading="lazy">
+
+            <div class="certificate-info">
+
+                <h3>Computer Training</h3>
+
+                <p>Certificate of Appreciation</p>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+
+
+<div class="lightbox" id="lightbox" onclick="tutupSertifikat(event)">
+
+    <button class="lightbox-close" onclick="tutupSertifikat(event)">×</button>
+
+    <img id="gambarBesar" src="" alt="Sertifikat ukuran besar">
+
+</div>
+
+
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+
+
+
+    <p class="subtitle">
+
+        Terima kasih sudah mengunjungi website saya!
+
+    </p>
+
+
+
+    <div class="actions">
+
+        <button class="btn" onclick="sapa()">
+
+            Klik Saya ✨
+
+        </button>
+
+
+
+        <button class="btn btn-outline" onclick="gantiTema()">
+
+            Ganti Tema 🌙
+
+        </button>
+
+    </div>
+
+
+
+    <div id="message2"></div>
+
+</section>
+
+
+
+<footer>
+
+    © 2026 Ahmad Qurthuby | Personal Website
+
+    <br><br>
+
+    Built with HTML, CSS & JavaScript
+
+</footer>
+
+
+
+<script>
+
+function kenalan() {
+
+    document.getElementById("message").innerHTML =
+
+    "Halo! Senang bertemu dengan kamu 👋";
+
+}
+
+
+
+function sapa() {
+
+    document.getElementById("message2").innerHTML =
+
+    "Terima kasih sudah mampir ke website Ahmad Qurthuby! 🚀";
+
+}
+
+
+
+function gantiTema() {
+
+    document.body.classList.toggle("light");
+
+}
+
+
+
+function bukaSertifikat(kartu) {
+
+    const gambar = kartu.querySelector("img");
+
+    document.getElementById("gambarBesar").src = gambar.src;
+
+    document.getElementById("lightbox").classList.add("active");
+
+}
+
+
+
+function tutupSertifikat(event) {
+
+    if (
+
+        event.target.id === "lightbox" ||
+
+        event.target.classList.contains("lightbox-close")
+
+    ) {
+
+        document.getElementById("lightbox").classList.remove("active");
+
+        document.getElementById("gambarBesar").src = "";
+
+    }
+
+}
+
+
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        document.getElementById("lightbox").classList.remove("active");
+
+    }
+
+});
+
+
+
+
+</script>
+</body>
+
+</html>
+
+
+
+
+
