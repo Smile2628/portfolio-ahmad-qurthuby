@@ -1367,21 +1367,26 @@ document.addEventListener("DOMContentLoaded", () => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!window.gsap || reduceMotion) return;
 
-  // Split the hero headline into accessible word spans for a staggered reveal.
+  // Safe hero headline reveal: animate the existing markup without rewriting text.
   const headline = document.querySelector(".hero h1");
-  if (headline && !headline.dataset.split) {
-    const original = headline.innerHTML;
-    headline.innerHTML = original.replace("I'm ", '<span class="hero-prefix">I\'m </span>')
-      .replace('<span>', '<span class="hero-name">');
-    headline.dataset.split = "true";
-    const name = headline.querySelector(".hero-name");
+  if (headline) {
+    const name = headline.querySelector("span");
+    gsap.from(headline, {
+      y: 26,
+      autoAlpha: 0,
+      duration: 0.8,
+      ease: "power3.out",
+      delay: 0.15,
+      clearProps: "transform"
+    });
     if (name) {
-      const words = name.textContent.trim().split(/\s+/);
-      name.innerHTML = words.map(word => '<span class="word">' + word + '</span>').join(" ");
-      gsap.from(name.querySelectorAll(".word"), {
-        yPercent: 110, rotateX: -55, autoAlpha: 0,
-        stagger: 0.12, duration: 0.85, ease: "power4.out",
-        delay: 0.25
+      gsap.from(name, {
+        y: 18,
+        autoAlpha: 0,
+        duration: 0.85,
+        ease: "power3.out",
+        delay: 0.3,
+        clearProps: "transform"
       });
     }
   }
