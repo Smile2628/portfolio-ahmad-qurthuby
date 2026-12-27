@@ -1631,7 +1631,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const updateScrollUI = () => {
     const max = document.documentElement.scrollHeight - window.innerHeight;
     const amount = max > 0 ? (window.scrollY / max) * 100 : 0;
-    if (progress) progress.style.width = amount + "%";
+    if (progress) progress.style.transform = "scaleX(" + (amount / 100) + ")";
     if (nav) nav.classList.toggle("nav-scrolled", window.scrollY > 24);
   };
   updateScrollUI();
